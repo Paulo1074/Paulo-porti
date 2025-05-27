@@ -159,28 +159,65 @@
   </header>
   <main>
     <section id="sobre">
-      <h2>Sobre Mim</h2>
-      <div class="content">
-        <div class="photo-box">
-          <img src="image/paulooo.jpg" alt="Foto de Paulo Otávio" />
-        </div>
-        <div class="info">
-          <h3>Paulo Otávio 👨‍💻</h3>
-          <p>Olá! Sou Paulo Otávio, um apaixonado por tecnologia e desenvolvimento web. Trabalho com HTML, CSS e JavaScript para criar sites modernos, bonitos e funcionais. Sempre em busca de aprender mais e transformar ideias em código.</p>
-        </div>
-        <style>
-.photo-box img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain; /* mostra toda a imagem, sem cortar */
-  object-position: center center;
-  display: block;
-  background-color: black; /* evita espaços brancos no fundo */
-}
+  <div class="content">
+    <div class="photo-box">
+      <img src="image/paulooo.jpg" alt="Minha foto">
+    </div>
+    <div class="info">
+      <h2>Sobre mim</h2>
+      <p>Sou Paulo Otávio, apaixonado por tecnologia e programação. Desde cedo me encantei pelo mundo digital e, ao longo do tempo, desenvolvi habilidades em desenvolvimento web e soluções criativas com código. Estou sempre em busca de novos aprendizados, explorando linguagens, frameworks e ferramentas que me ajudem a criar projetos modernos, funcionais e que façam a diferença. Meu objetivo é unir conhecimento e inovação para transformar ideias em realidade.</p>
+    </div>
+  </div>
+</section>
 
+<style>
+  #sobre {
+    padding: 20px;
+  }
 
+  #sobre .content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+  }
 
-/* efeito brilho animado contínuo */
+  .photo-box {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  #sobre .info {
+    max-width: calc(100% - 170px); /* 170px = foto + gap */
+  }
+
+  /* Ajuste para celular */
+  @media (max-width: 600px) {
+    #sobre .content {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    #sobre .info {
+      max-width: 100%;
+      text-align: center;
+    }
+
+    .photo-box {
+      width: 120px;
+      height: 120px;
+    }
+  }
+  /* efeito brilho animado contínuo */
 @keyframes glow {
   0%, 100% {
     box-shadow:
@@ -197,9 +234,6 @@
 .photo-box {
   animation: glow 2.5s infinite ease-in-out;
 }
-
-
-
 </style>
       </div>
     </section>
