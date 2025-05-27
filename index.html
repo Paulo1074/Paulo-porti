@@ -2,8 +2,111 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paulo Otávio | Desenvolvedor</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* CSS MÍNIMO PARA RESPONSIVIDADE */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .topo {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem;
+    }
+
+    .topo .logo {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .hero .texto h1 {
+      font-size: 2rem;
+    }
+
+    .hero .foto img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%; /* Sempre redonda */
+      object-fit: cover;
+      margin-top: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        flex-direction: row;
+        justify-content: space-around;
+        text-align: left;
+      }
+
+      .hero .texto h1 {
+        font-size: 3rem;
+      }
+
+      /* Mantém redonda também em telas grandes */
+      .hero .foto img {
+        width: 250px;
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="logo">Paulo Otávio</div>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="texto">
+      <h1>DEVELOPER</h1>
+      <ul class="funcoes">
+        <li>Paulo Otávio Alves Pereira</li>
+      </ul>
+    </div>
+    <div class="foto">
+      <img src="image/paulooo.jpg" alt="Sua Foto" />
+    </div>
+  </main>
+</body>
+</html>
+<!-- site Portifólio-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Paulo Otávio</title>
   <style>
     /* Reset simples */
     * {
@@ -148,17 +251,9 @@
 <body>
   <!-- Fundo animado galáxia -->
   <div id="particles-js"></div>
-
-  <header>
-    <h1>Paulo Otávio</h1>
-    <nav>
-      <a href="#sobre">Sobre</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#contato">Contato</a>
-    </nav>
-  </header>
   <main>
-    <section id="sobre">
+      
+  <section id="sobre">
   <div class="content">
     <div class="photo-box">
       <img src="image/paulooo.jpg" alt="Minha foto">
