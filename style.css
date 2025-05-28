@@ -4,32 +4,59 @@
   box-sizing: border-box;
 }
 
-body {
-  font-family: 'Arial', sans-serif;
-  background-color: #000;
-  color: white;
+@font-face {
+  font-family: 'WDXL Lubrifont TC';
+  src: url('fonts/WDXL-Lubrifont-TC.woff2') format('woff2'),
+       url('fonts/WDXL-Lubrifont-TC.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
+
+.titulo-principal {
+  font-family: 'WDXL Lubrifont TC', sans-serif;
+  font-weight: 900;
+  font-size: 70px;
+    margin-top: 180px; /* espaçamento acima do section */
+  margin-bottom: 60px; /* espaçamento abaixo do main */
+}
+
+#sobre {
+  margin-top: 650px; /* espaçamento acima do section */
+  padding: 80px;
+  color: #fff;
+  /* outras regras que já tinha... */
+}
+
 
 .topo {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-between; /* Esse cria espaçamento grande */
   padding: 20px 40px;
   font-size: 18px;
   font-weight: bold;
 }
 
+
 .hero {
+  padding-top: 100px; /* diminua bastante, ou use 0 para ir pro topo exato */
+  margin-top: 0;
+  height: 100vh; /* opcional, para ocupar toda altura da tela */
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 50px 40px;
-  height: 90vh;
+  flex-direction: column;
+  align-items: center; /* centraliza horizontalmente */
+  justify-content: flex-start; /* alinha pro topo verticalmente */
 }
 
-.texto h1 {
-  font-size: 64px;
-  line-height: 1.1;
+
+.texto {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px; /* espaçamento entre os elementos */
 }
+
 
 .texto h1 span {
   color: white;
@@ -69,3 +96,235 @@ body {
 .box:hover {
   box-shadow: 0 8px 20px rgba(255, 255, 255, 0.25);
 }
+
+/* Reset simples */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    /* Fundo particles */
+    #particles-js {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1; /* atrás do conteúdo */
+      background: #000; /* base escura */
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #ffffff;
+      line-height: 1.6;
+      padding: 10px;
+      /* Não precisa background aqui, pois particles já cobre */
+      min-height: 100vh;
+      background: transparent;
+      position: relative;
+      z-index: 0;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    header h1 {
+      font-size: 3rem;
+      color: #f7fafb;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffffff;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      background: rgba(0, 0, 0, 0.6); /* leve transparência para destacar texto */
+    }
+    section {
+      margin-bottom: 50px;
+    }
+    section h2 {
+      font-size: 2rem;
+      border-bottom: 2px solid #ffffff;
+      padding-bottom: 10px;
+      margin-bottom: 40px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: #222;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.7);
+      transition: transform 0.3s ease;
+    }
+    .project-card:hover {
+      transform: scale(1.05);
+    }
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+    .project-card p {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      color: #555;
+      font-size: 0.9rem;
+    }
+    /* Botão contato */
+    .btn-contact {
+      display: inline-block;
+      margin-top: 15px;
+      background: #ffffff;
+      color: #121212;
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn-contact:hover {
+      background: #ffffff;
+    }
+
+    /* Estilo da box quadrada da foto */
+    .photo-box {
+      width: 150px;
+      height:150px;
+      border-radius: 24px; /* bordas arredondadas leves */
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      flex-shrink: 0;
+    }
+    .photo-box img {
+      width: 70%;
+      height: 150%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Container flex para a seção sobre */
+    #sobre .content {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    #sobre .info {
+      color: #ffffff;
+      max-width: calc(100% - 170px);
+    }
+/*sobre*/
+  #sobre {
+    
+    padding: 40px;
+  }
+
+  #sobre .content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .photo-box {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  #sobre .info {
+    max-width: calc(100% - 170px); /* 170px = foto + gap */
+  }
+
+  /* Ajuste para celular */
+  @media (max-width: 600px) {
+    #sobre .content {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    #sobre .info {
+      max-width: 100%;
+      text-align: center;
+    }
+
+    .photo-box {
+      width: 120px;
+      height: 120px;
+    }
+  }
+
+
+.photo-box {
+  animation: glow 2.5s infinite ease-in-out;
+}
+
+@keyframes breath {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+  /* efeito brilho animado */
+/* aplica transição suave */
+.texto > div > a svg.icon-breath {
+  transition: filter 0.3s ease, drop-shadow 0.3s ease;
+}
+
+/* no hover do link, aciona o brilho */
+.texto > div > a:hover svg.icon-breath {
+  filter: brightness(1.2) drop-shadow(0 0 8px #fff);
+}
+
+/* Efeito de respiração */
+.icon-breath {
+  animation: breath 2.5s ease-in-out infinite;
+}
+
+/* Definição da animação */
+@keyframes breath {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+
