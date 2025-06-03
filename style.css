@@ -840,3 +840,43 @@ footer .container .content .social p {
     background: linear-gradient(135deg, #8c52ff, #6f00ff); /* Inverte o gradiente no hover */
 }
 
+/* logos tecnologias */
+
+.technologies-container {
+  max-width: 1200px;
+  margin: 20px auto 40px auto;
+  padding: 0 20px;
+}
+
+.technologies {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: -60px;
+}
+
+.tech-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+.tech-item img {
+  width: 48px;
+  height: 48px;
+  animation: arrow 1.5s infinite alternate;
+
+}
+  
+.tech-item span {
+  color: white;
+  font-weight: 600;
+}
+
+
+
+
+
