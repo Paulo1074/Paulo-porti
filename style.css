@@ -736,11 +736,12 @@ header .container .content .extra-nav a:hover span {
   background: transparent;
 }
 
-.contact .container .content .contact-area .right-side form input::placeholde,
+.contact .container .content .contact-area .right-side form input::placeholder,
 .contact .container .content .contact-area .right-side form textarea::placeholder {
   font-size: 1.2rem;
   font-weight: bold;
 }
+
 
 .contact .container .content .contact-area .right-side form textarea {
   resize: none;
@@ -1071,6 +1072,6 @@ footer .container .content .social p {
   /* Ajuste para scrollbar menor */
   ::-webkit-scrollbar {
     width: 3px;
-  }
+  } 
 }
 
