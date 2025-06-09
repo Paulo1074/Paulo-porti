@@ -22,3 +22,5 @@ atualizarDataHora();
 
 // Atualiza a cada segundo
 setInterval(atualizarDataHora, 1000);
+
+

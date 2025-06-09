@@ -934,48 +934,72 @@ footer .container .content .social p {
 }
 
 /* Efeitos personalizados por tecnologia */
+.skills-section {
+    padding: 80px 20px;
+    background: #0d0d0d;
+    color: white;
+    text-align: center;
+}
+
+.skills-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
 .skill-box {
-  background: rgba(255, 255, 255, 0.02);
-  border: 2px solid #12121230;
-  padding: 20px;
-  border-radius: 15px;
-  transition: all 0.4s ease;
-  text-align: center;
-  color: #fff;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px 20px;
+    height: 200px; /* altura fixa */
+    width: 160px;  /* largura fixa opcional */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
 }
 
 .skill-box i {
-  font-size: 40px;
-  transition: transform 0.3s ease, color 0.3s ease;
+    font-size: 50px;
+    margin-bottom: 10px;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.skill-box p {
-  margin-top: 10px;
-  font-size: 1rem;
-  font-weight: 500;
-  transition: color 0.3s ease;
+.skill-box span {
+    font-size: 1.1rem;
+    font-weight: 600;
+    font-family: 'IBM Plex Sans', sans-serif;
+    text-align: center;
 }
 
-/* Estilo ao passar o mouse com cores da tecnologia */
-.skill-box.html:hover {
-  border-color: #e44d26;
-  color: #e44d26;
+@media (max-width: 600px) {
+    .skill-box {
+        height: auto;
+        width: 100%;
+    }
 }
 
-.skill-box.css:hover {
-  border-color: #264de4;
-  color: #264de4;
-}
-
-.skill-box.js:hover {
-  border-color: #f0db4f;
-  color: #f0db4f;
-}
-
-.skill-box.csharp:hover {
-  border-color: #54009e;
-  color: #54009e;
-}
 
 /* Efeito no ícone */
 .skill-box:hover i {
